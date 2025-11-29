@@ -1,0 +1,76 @@
+```
+# Dependencies
+node_modules/
+vendor/bundle/
+vendor/cache/
+vendor/gems/
+.gems/
+
+# Build outputs
+build/
+dist/
+*.min.js
+*.min.css
+*.bundle.js
+
+# React Native specific
+android/build/
+android/app/build/
+ios/build/
+ios/Pods/
+*.xcodeproj/
+*.xcworkspace/
+DerivedData/
+Pods/
+
+# Ruby/Rails
+.bundle/
+*.gem
+*.rbc
+coverage/
+InstalledFiles
+pkg/
+spec/reports/
+test/tmp/
+test/version_tmp/
+tmp/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# TypeScript
+*.tsbuildinfo
+.next/
+nuxt/dist/
+
+# Test results
+test-report.xml
+```
